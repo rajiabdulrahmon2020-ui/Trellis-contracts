@@ -13,6 +13,8 @@ Usage: python3 scripts/fix-shared-build.py
 import os
 import sys
 
+import utils.transport
+import utils.session
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 
 
